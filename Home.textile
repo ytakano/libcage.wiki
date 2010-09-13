@@ -2,7 +2,7 @@ h2. What?
 
 _libcage_ is a library of Kademlia, which is one of the algorithm of a distributed hash table (DHT). _libcage_ is written in C++, depends on libevent, Boost and libcrypto, and is available on Linux, MacOS X, *BSD.
 
-There are several libraries of DHTs, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider to NATs. Therefore, even though DHTs have potentials to refine upon the distributed Internet systems, they aren't widely used yet because of lack of appropriate implementations. _libcage_ is tackling to this problem for a feature of the Internet.
+There are several libraries of DHTs, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider to NATs. Therefore, even though DHTs have potentials to refine upon the distributed Internet systems, they aren't widely used yet because of lack of practical implementations. _libcage_ is tackling to this problem for a feature of the Internet and being intended for peer-to-peer networks having billions of peers.
 
 
 h2. Features
@@ -16,8 +16,62 @@ h2. Features
 
 h2. Compiling and Installation
 
-_under constructing..._
+h3. Getting The Source Code from GitHub
 
+First of all, please get the source code from git and checkout _libev_, which is the latest branch of _libcage_.
+
+pre. $ git clone git@github.com:ytakano/libcage.git
+$ cd libcage
+$ git checkout libev
+
+
+h3. Compiling
+
+_libcage_ depends on Boost (http://www.boost.org/) and libevent (http://monkey.org/~provos/libevent/), so please install it before compiling. Furthermore _libcage_ uses OMake (http://omake.metaprl.org/index.html) to build, so please install it, too.
+
+You can then compile as though
+
+pre. $ omake
+
+If you want to enable debugging, please use DEBUG flag as if
+
+pre. $ omake DEBUG=TRUE
+
+If you'd like to use libev instead of libevent, please use EV flag as if
+
+pre. $ omake EV=TRUE
+
+_libcage_ internally includes event.h, so please check the availability of it before compiling. If you have installed libev from MacPorts, there must be /opt/local/include/ev-event.h. Thus, you should create symbolic link to ev-event.h on a include path, such as /usr/local/include/event.h.
+
+pre. (if you use libev from MacPorts)
+# ln -s /opt/local/include/ev-event.h /usr/local/include/event.h
+
+h3. Installation
+
+Finaly you can install _libcage_ as though
+
+pre. # omake install
+
+_libcage_ will be installed to /usr/local after typing the above. If you want to install to any other place, please use PREFIX option as though
+
+pre. # omake PREFIX=/sw/local
+
+_libcage_ will be installed to /sw/local after the above.
+
+h3. Uninstallation
+
+You can uninstall _libcage_ as though
+
+pre. # omake
+
+or
+
+pre. # omake PREFIX=/sw/local
+
+or
+
+pre. # rm -rf /usr/local/include/libcage
+# rm /usr/local/lib/libcage*
 
 h2. Getting Started with _libcage_
 
