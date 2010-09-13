@@ -27,7 +27,7 @@ $ git checkout libev
 
 h3. Compiling
 
-_libcage_ depends on Boost (http://www.boost.org/) and libevent (http://monkey.org/~provos/libevent/), so please install it before compiling. Furthermore _libcage_ uses OMake (http://omake.metaprl.org/index.html) to build, so please install it, too.
+_libcage_ depends on "Boost (Boost C++ Libraries)":http://www.boost.org/ and "libevent (libevent - an event notification library)":http://monkey.org/~provos/libevent/, so please install it before compiling. Furthermore _libcage_ uses "OMake (The OMake build system)":http://omake.metaprl.org/index.html to build, so please install it, too.
 
 You can then compile as though
 
@@ -37,7 +37,7 @@ If you want to enable debugging, please use DEBUG flag as if
 
 pre. $ omake DEBUG=TRUE
 
-If you'd like to use libev instead of libevent, please use EV flag as if
+If you'd like to use "libev (libev)":http://software.schmorp.de/pkg/libev.html instead of libevent, please use EV flag as if
 
 pre. $ omake EV=TRUE
 
