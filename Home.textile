@@ -9,9 +9,9 @@ h2. Features
 
 * distributed key-value storing infrastructure
 * NATs problems free
-* resilience of Churn
+* Churn resilience
 * application level reliable data transferring
-* distributed as open source under BSD license
+* open source under BSD license
 
 
 h2. Compiling and Installation
