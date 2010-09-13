@@ -7,8 +7,8 @@ There are several libraries of DHTs, such as OpenDHT, Bamboo DHT, Overlay Weaver
 
 h2. Features
 
-* distributed key-value storing infrastructure
-* NATs problems free
+* distributed key-value storing
+* NATs traversal
 * Churn resilience
 * application level reliable data transferring
 * open source under BSD license
