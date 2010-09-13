@@ -2,7 +2,7 @@ h2. What?
 
 _libcage_ is a library of Kademlia, which is one of the algorithm of a distributed hash table (DHT). _libcage_ is written in C++, depends on libevent, Boost and libcrypto, and is available on Linux, MacOS X, *BSD.
 
-There are several libraries of DHTs, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider to NATs. Therefore, even though DHTs have potentials to refine upon the distributed Internet systems, they aren't widely used yet because of lack of practical implementations. _libcage_ is tackling to this problem for a feature of the Internet and being intended for peer-to-peer networks having billions of peers.
+There are several libraries of DHTs, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider to NATs. Therefore, even though DHTs have potentials to refine upon the distributed Internet systems, they aren't widely used yet because of lack of practical implementations. _libcage_ is tackling to this problem for a feature of the Internet and being intended for the next generation of peer-to-peer networks having billions of peers.
 
 
 h2. Features
@@ -41,14 +41,14 @@ If you'd like to use "libev (libev)":http://software.schmorp.de/pkg/libev.html i
 
 pre. $ omake EV=TRUE
 
-_libcage_ internally includes event.h, so please check the availability of it before compiling. If you have installed libev from MacPorts, there must be /opt/local/include/ev-event.h. Thus, you should create symbolic link to ev-event.h on a include path, such as /usr/local/include/event.h.
+_libcage_ internally includes event.h, so please check the availability of it before compiling. If you have installed libev from MacPorts, there must be /opt/local/include/ev-event.h. Thus, you should create a symbolic link to ev-event.h on a include path, such as /usr/local/include/event.h.
 
 pre. (if you use libev from MacPorts)
 # ln -s /opt/local/include/ev-event.h /usr/local/include/event.h
 
 h3. Installation
 
-Finaly you can install _libcage_ as though
+Finally you can install _libcage_ as though
 
 pre. # omake install
 
