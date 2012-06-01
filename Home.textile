@@ -1,8 +1,8 @@
 h2. What?
 
-_libcage_ is a library of Kademlia, which is one of the algorithm of a distributed hash table (DHT). _libcage_ is written in C++, depends on libevent, Boost and libcrypto, and is available on Linux, MacOS X, *BSD.
+_libcage_ is a library implementing Kademlia, which is a distributed hash table (DHT) algorithm. _libcage_ is written in C++, depends on libevent, Boost and libcrypto, and is available on Linux, MacOS X, *BSD.
 
-There are several libraries of DHTs, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider to NATs. Therefore, even though DHTs have potentials to refine upon the distributed Internet systems, they aren't widely used yet because of lack of practical implementations. _libcage_ is tackling to this problem for a feature of the Internet and being intended for the next generation of peer-to-peer networks having billions of peers.
+There are several DHT libraries, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider to NATs. Therefore, even though these DHTs have potentials to refine upon the distributed Internet systems, they aren't widely used yet because of lack of practical implementations. _libcage_ is tackling to this problem for a feature of the Internet and being intended for the next generation of peer-to-peer networks having billions of peers.
 
 
 h2. Features
@@ -75,7 +75,7 @@ pre. # rm -rf /usr/local/include/libcage
 
 h2. Getting Started with _libcage_
 
-_under constructing..._
+_under construction..._
 
 h3. for the Internet of IPv4
 
