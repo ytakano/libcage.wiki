@@ -1,16 +1,16 @@
 h2. What?
 
-_libcage_ is a library implementing Kademlia, which is a distributed hash table (DHT) algorithm. _libcage_ is written in C++, depends on libevent, Boost and libcrypto, and is available on Linux, MacOS X, *BSD.
+_libcage_ is a C++ library that implements the Kademlia distributed hash table (DHT) algorithm. Relies on libevent, Boost, and libcrypto; works on Linux, MacOS X, *BSD.
 
-There are several DHT libraries, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider to NATs. Therefore, even though these DHTs have potentials to refine upon the distributed Internet systems, they aren't widely used yet because of lack of practical implementations. _libcage_ is tackling to this problem for a feature of the Internet and being intended for the next generation of peer-to-peer networks having billions of peers.
+There already exists several DHT libraries, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider NATs. Therefore, even though these DHT libraries can potentially allow us to build peer-2-peer Internet application, they aren't widely used yet, because they aren't practical to implment. _libcage_ is tackling this problem and is intended for the next generation of peer-to-peer networks having billions of peers.
 
 
 h2. Features
 
-* distributed key-value storing
-* NATs traversal
-* Churn resilience
-* application level reliable data transferring
+* distributed key-value storage
+* NAT traversal
+* churn resilience
+* application-level reliable data transfer
 * open source under BSD license
 
 
@@ -18,7 +18,7 @@ h2. Compiling and Installation
 
 h3. Getting The Source Code from GitHub
 
-First of all, please get the source code from git and checkout _libev_, which is the latest branch of _libcage_.
+First of all, download the source code using git, and checkout _libev_, which is the latest branch of _libcage_.
 
 pre. $ git clone git@github.com:ytakano/libcage.git
 $ cd libcage
@@ -27,21 +27,21 @@ $ git checkout libev
 
 h3. Compiling
 
-_libcage_ depends on "Boost (Boost C++ Libraries)":http://www.boost.org/ and "libevent (libevent - an event notification library)":http://monkey.org/~provos/libevent/, so please install it before compiling. Furthermore _libcage_ uses "OMake (The OMake build system)":http://omake.metaprl.org/index.html to build, so please install it, too.
+_libcage_ depends on "Boost (Boost C++ Libraries)":http://www.boost.org/ and "libevent (libevent - an event notification library)":http://monkey.org/~provos/libevent/, so be sure you have it installed before compiling. Furthermore _libcage_ uses "OMake (The OMake build system)":http://omake.metaprl.org/index.html to build.
 
-You can then compile as though
+Once you've made sure that you've installed all the required tools, you should be able to compile by running:
 
 pre. $ omake
 
-If you want to enable debugging, please use DEBUG flag as if
+If you want to enable debugging, use the @DEBUG@ flag:
 
 pre. $ omake DEBUG=TRUE
 
-If you'd like to use "libev (libev)":http://software.schmorp.de/pkg/libev.html instead of libevent, please use EV flag as if
+If you'd like to use "libev (libev)":http://software.schmorp.de/pkg/libev.html instead of libevent, use the @EV@ flag
 
 pre. $ omake EV=TRUE
 
-_libcage_ internally includes event.h, so please check the availability of it before compiling. If you have installed libev from MacPorts, there must be /opt/local/include/ev-event.h. Thus, you should create a symbolic link to ev-event.h on a include path, such as /usr/local/include/event.h.
+_libcage_ internally includes event.h, so be sure it is available, before compiling. If you have installed libev from MacPorts, there must be /opt/local/include/ev-event.h. Thus, you should create a symbolic link to ev-event.h on a include path, such as /usr/local/include/event.h.
 
 pre. (if you use libev from MacPorts)
 # ln -s /opt/local/include/ev-event.h /usr/local/include/event.h
