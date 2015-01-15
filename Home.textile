@@ -2,7 +2,7 @@ h2. What?
 
 _libcage_ is a C++ library that implements the Kademlia distributed hash table (DHT) algorithm. Relies on libevent, Boost, and libcrypto; works on Linux, MacOS X, *BSD.
 
-There already exists several DHT libraries, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider NATs. Therefore, even though these DHT libraries can potentially allow us to build peer-2-peer Internet application, they aren't widely used yet, because they aren't practical to implment. _libcage_ is tackling this problem and is intended for the next generation of peer-to-peer networks having billions of peers.
+There already exists several DHT libraries, such as OpenDHT, Bamboo DHT, Overlay Weaver, Khashmir, etc. However most implementations don't consider NATs. Therefore, even though these DHT libraries can potentially allow us to build peer-2-peer Internet application, they aren't widely used yet, because they aren't practical to implement. _libcage_ is tackling this problem and is intended for the next generation of peer-to-peer networks having billions of peers.
 
 
 h2. Features
